@@ -1,2 +1,0 @@
-specialty,is_active,name,description,clinic_id,created_by,sections,id,created_date,updated_date,created_by_id,is_sample
-"1","true","teste","","1","","[{""title"":""tes"",""questions"":[]}]","69a9d29a1c668afa2a4cc502","2026-03-05T18:59:38.632000","2026-03-05T18:59:38.632000","699ef216c58fb1187a15178e","false"

@@ -1,3 +1,0 @@
-password,full_name,role,user_category,last_login,clinic_id,email,status,id,created_date,updated_date,created_by_id,is_sample
-"123456","b","admin","","2026-03-30T11:26:59.217Z","699f0706d3d2ed5032e2fc45","b@gmail.com","active","699f07073fc4659b926fa442","2026-02-25T14:28:23.212000","2026-03-30T11:28:46.083000","699ef216c58fb1187a15178e","false"
-"123456","a","admin","","2026-03-31T18:18:05.401Z","699f06e87716ee8187102c4c","a@gmail.com","active","699f06e81feb75ef186afb35","2026-02-25T14:27:52.726000","2026-03-31T18:18:05.864000","699ef216c58fb1187a15178e","false"

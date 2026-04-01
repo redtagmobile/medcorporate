@@ -1,2 +1,0 @@
-amount,notes,attachments,due_date,description,supplier,recurrence_type,category,clinic_id,recurrent,payment_date,payment_method,status,id,created_date,updated_date,created_by_id,is_sample
-"1","","[]","2026-03-05T03:00:00.000Z","1","1","","aluguel","1","false","","","pendente","69a9d9ff0b56c8d1fa47e0d3","2026-03-05T19:31:11.184000","2026-03-05T19:31:11.184000","699ef216c58fb1187a15178e","false"
