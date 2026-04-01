@@ -1,0 +1,2 @@
+used_sessions,notes,patient_id,payment_status,pacote_id,purchase_date,expiration_date,clinic_id,total_sessions,status,id,created_date,updated_date,created_by_id,is_sample
+"0","","1","pendente","1","2026-03-26T03:00:00.000Z","2026-03-03T03:00:00.000Z","1","1","ativo","69a9d98bd309b495e980409f","2026-03-05T19:29:15.976000","2026-03-05T19:29:15.976000","699ef216c58fb1187a15178e","false"

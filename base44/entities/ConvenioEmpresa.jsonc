@@ -1,0 +1,92 @@
+{
+  "name": "ConvenioEmpresa",
+  "type": "object",
+  "properties": {
+    "clinica_id": {
+      "type": "string",
+      "description": "ID da cl\u00ednica que cadastrou o conv\u00eanio"
+    },
+    "nome_convenio": {
+      "type": "string",
+      "description": "Nome do conv\u00eanio"
+    },
+    "nome_empresa": {
+      "type": "string",
+      "description": "Nome da empresa conveniada"
+    },
+    "cnpj_empresa": {
+      "type": "string",
+      "description": "CNPJ da empresa"
+    },
+    "contato_empresa": {
+      "type": "string",
+      "description": "Telefone ou email de contato da empresa"
+    },
+    "tipo_desconto": {
+      "type": "string",
+      "enum": [
+        "percentual",
+        "valor_fixo"
+      ],
+      "default": "percentual",
+      "description": "Tipo de desconto oferecido"
+    },
+    "valor_desconto": {
+      "type": "number",
+      "description": "Valor do desconto (percentual ou valor fixo em reais)"
+    },
+    "descricao": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o ou observa\u00e7\u00f5es sobre o conv\u00eanio"
+    },
+    "regras": {
+      "type": "string",
+      "description": "Regras ou condi\u00e7\u00f5es do conv\u00eanio"
+    },
+    "clinicasParceiras": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Cl\u00ednicas parceiras do conv\u00eanio"
+    },
+    "data_solicitacao": {
+      "type": "string",
+      "format": "date",
+      "description": "Data em que o conv\u00eanio foi solicitado"
+    },
+    "data_aprovacao": {
+      "type": "string",
+      "format": "date",
+      "description": "Data em que o conv\u00eanio foi aprovado/recusado"
+    },
+    "aprovado_por": {
+      "type": "string",
+      "description": "Email do admin que aprovou/recusou"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pendente",
+        "aprovado",
+        "recusado"
+      ],
+      "default": "pendente",
+      "description": "Status da solicita\u00e7\u00e3o do conv\u00eanio"
+    },
+    "motivo_recusa": {
+      "type": "string",
+      "description": "Motivo da recusa (se aplic\u00e1vel)"
+    },
+    "ativo": {
+      "type": "boolean",
+      "default": true,
+      "description": "Se o conv\u00eanio est\u00e1 ativo"
+    }
+  },
+  "required": [
+    "clinica_id",
+    "nome_empresa",
+    "data_solicitacao"
+  ]
+}

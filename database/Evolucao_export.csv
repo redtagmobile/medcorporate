@@ -1,0 +1,2 @@
+categoria_profissional,attachments,patient_id,appointment_id,evolution_date,atendimento_id,title,clinic_id,professional_id,content,status,id,created_date,updated_date,created_by_id,is_sample
+"dentista","[]","69a04341fcc7bd80125827da","","2026-02-26T13:17","","dddd","699f06e87716ee8187102c4c","69a042ff2dccd40df60d2b5f","dddd","finalizado","69a0485ea4a6ee4d2030b5d4","2026-02-26T13:19:26.785000","2026-02-26T13:19:26.785000","699ef216c58fb1187a15178e","false"

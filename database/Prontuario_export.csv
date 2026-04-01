@@ -1,0 +1,2 @@
+profissional_id,recomendacoes,anexos,servico_id,sintomas,exame_fisico,data_atendimento,observacoes,categoria_profissional,queixa_principal,diagnostico,proxima_consulta,paciente_id,clinica_id,tratamento,status,id,created_date,updated_date,created_by_id,is_sample
+"1","","[]","1","","","2026-03-31T03:00:00.000Z","","1","","","","1","1","","finalizado","69a9de70037b8f4d4d2a1e5e","2026-03-05T19:50:08.181000","2026-03-05T19:50:08.181000","699ef216c58fb1187a15178e","false"

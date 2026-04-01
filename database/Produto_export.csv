@@ -1,0 +1,2 @@
+cost,notes,price,supplier,name,description,min_stock,category,stock_quantity,clinic_id,barcode,status,id,created_date,updated_date,created_by_id,is_sample
+"10","","20","Med Remedios","remedio pra barriga","","10","medicamento","11","699f06e87716ee8187102c4c","78989","ativo","69a6e113b2002ae13f574447","2026-03-03T13:24:35.338000","2026-03-03T13:24:35.338000","699ef216c58fb1187a15178e","false"
