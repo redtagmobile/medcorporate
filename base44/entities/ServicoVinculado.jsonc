@@ -1,0 +1,23 @@
+{
+  "name": "ServicoVinculado",
+  "type": "object",
+  "properties": {
+    "clinic_id": {
+      "type": "string",
+      "description": "ID da cl\u00ednica dona dos servi\u00e7os"
+    },
+    "id_origem": {
+      "type": "string",
+      "description": "ID do servi\u00e7o Particular (origem do v\u00ednculo)"
+    },
+    "id_destino": {
+      "type": "string",
+      "description": "ID do servi\u00e7o MED Corporate (destino do v\u00ednculo)"
+    }
+  },
+  "required": [
+    "clinic_id",
+    "id_origem",
+    "id_destino"
+  ]
+}
