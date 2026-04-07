@@ -34,7 +34,7 @@ export default tseslint.config(
     ignores: [
       "dist/**",
       "node_modules/**",
-      "base44/**",
+      "enginer_logic/**",
       "vite.config.js",
       "tailwind.config.js",
       "postcss.config.js",
